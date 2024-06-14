@@ -1,6 +1,6 @@
 # Setting up your project
 - Open WorldBox directory
-- Open folder named "Mods"
+- Open or create folder named "Mods"
 - Create folder with your project name
 - Create "mod.json" file and paste this template into it
 ```json

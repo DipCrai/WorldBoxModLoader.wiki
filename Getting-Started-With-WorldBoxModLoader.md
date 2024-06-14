@@ -25,3 +25,15 @@ Example: `"Scripts": [ "AAA.cs", "BBB.cs", "CCC.cs", "Folder name\ScriptName.cs"
 Example `"EntryPoint": "NamespaceName.ClassName"`
 
 **You can also create folder called "dependencies" that contains your mod dependencies (dll files)**
+
+Here is an example of the file that should result in the end
+```
+{
+  "ModName": "Sample mod",
+  "Author": "DipCrai",
+  "Description": "Just sample mod",
+  "Version": "1.0",
+  "Scripts": [ "Mod.cs", "Debugger.cs", "Utils.cs" ],
+  "EntryPoint": "SampleMod.Mod"
+}
+```

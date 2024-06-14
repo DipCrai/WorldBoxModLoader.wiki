@@ -1,8 +1,8 @@
 # Setting up your project
 - Open WorldBox directory
-- Open or create folder named "Mods"
+- Open or create folder named `Mods`
 - Create folder with your project name
-- Create "mod.json" file and paste this template into it
+- Create `mod.json` file and paste this template into it
 ```json
 {
   "ModName": "",
@@ -13,20 +13,20 @@
   "EntryPoint": ""
 }
 ```
-- In field called "ModName" enter the name of your mod
-- In field called "Author" enter author name of your mod
-- In field called "Description" enter description of your mod
-- In field called "Version" enter version of your mod
-- In field called "Scripts" list all files in your mod directory with extension ".cs"
+- In field called `ModName` enter the name of your mod
+- In field called `Author` enter author name of your mod
+- In field called `Description` enter description of your mod
+- In field called `Version` enter version of your mod
+- In field called `Scripts` list all files in your mod directory with extension `.cs`
 
 Example: `"Scripts": [ "AAA.cs", "BBB.cs", "CCC.cs", "Folder name\\ScriptName.cs" ]`
 
 Make sure that `\` is replaced with `\\`, otherwise the game will throw an error.
-- In filed called "EntryPoint" enter name of class that contains method called "Main"
+- In filed called `EntryPoint` enter name of class that contains method called `Main`
 
 Example `"EntryPoint": "NamespaceName.ClassName"`
 
-**You can also create folder called "dependencies" that contains your mod dependencies (dll files)**
+**You can also create folder called `dependencies` that contains your mod dependencies (dll files)**
 
 Here is an example of the file that should result in the end:
 ```json
@@ -40,9 +40,9 @@ Here is an example of the file that should result in the end:
 }
 ```
 # Creating an entry point
-- Create file with name specified in the "mod.json" file
+- Create file with name specified in the `mod.json` file
 
-The entry point path is specified in the "mod.json" file (NamespaceName.ClassName). This means your C# file should look like this:
+The entry point path is specified in the `mod.json` file (`NamespaceName.ClassName`). This means your C# file should look like this:
 ```cs
 using UnityEngine;
 

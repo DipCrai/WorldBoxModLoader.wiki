@@ -19,7 +19,8 @@
 - In field called "Version" enter version of your mod
 - In field called "Scripts" list all files in your mod directory with extension ".cs"
 
-Example: `"Scripts": [ "AAA.cs", "BBB.cs", "CCC.cs", "Folder name\ScriptName.cs" ]`
+Example: `"Scripts": [ "AAA.cs", "BBB.cs", "CCC.cs", "Folder name\\ScriptName.cs" ]`
+Make sure that \ is replaced with \\, otherwise the game will throw an error.
 - In filed called "EntryPoint" enter name of class that contains method called "Main"
 
 Example `"EntryPoint": "NamespaceName.ClassName"`

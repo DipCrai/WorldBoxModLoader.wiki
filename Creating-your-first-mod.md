@@ -3,7 +3,7 @@
 - Open folder named "Mods"
 - Create folder with your project name
 - Create "mod.json" file and paste this template into it
-```
+```json
 {
   "ModName": "",
   "Author": "",
@@ -26,8 +26,8 @@ Example `"EntryPoint": "NamespaceName.ClassName"`
 
 **You can also create folder called "dependencies" that contains your mod dependencies (dll files)**
 
-Here is an example of the file that should result in the end
-```
+Here is an example of the file that should result in the end:
+```json
 {
   "ModName": "Sample mod",
   "Author": "DipCrai",
@@ -37,4 +37,45 @@ Here is an example of the file that should result in the end
   "EntryPoint": "SampleMod.Mod"
 }
 ```
-# Coding your mod
+# Creating an entry point
+- Create file with name specified in the "mod.json" file
+
+The entry point path is specified in the "mod.json" file (NamespaceName.ClassName). This means your C# file should look like this:
+```cs
+using UnityEngine;
+
+namespace NamespaceName
+{
+    public class ClassName
+    {
+        public static void Main()
+        {
+            //This method is the entry point. 
+        }
+    }
+}
+```
+Here is an example of the code that should result in the end:
+```cs
+using UnityEngine;
+
+namespace SampleMod
+{
+    public class Mod
+    {
+        public static void Main()
+        {
+            Debug.Log("Init Sample Mod");
+            GameObject sampleObject = new GameObject("Sample Object");
+            sampleObject.AddComponent<SampleComponent>();
+        }
+    }
+    public class SampleComponent : MonoBehaviour
+    {
+        private void Start()
+        {
+            Debug.Log("Sample component");
+        }
+    }
+}
+```

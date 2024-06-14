@@ -37,3 +37,4 @@ Here is an example of the file that should result in the end
   "EntryPoint": "SampleMod.Mod"
 }
 ```
+# Coding your mod

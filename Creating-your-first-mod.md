@@ -41,8 +41,12 @@ Here is an example of the file that should result in the end:
 ```
 # Creating an entry point
 - Create file with name specified in the `mod.json` file
+- Add necessary usings
+- Create namespace with namespace name specified in the `mod.json` file (`NamespaceName.ClassName`)
+- Add class with class name specified in the `mod.json` file (`NamespaceName.ClassName`)
+- In class create method called `Main`
 
-The entry point path is specified in the `mod.json` file (`NamespaceName.ClassName`). This means your C# file should look like this:
+After this steps your C# file should look like this:
 ```cs
 using UnityEngine;
 

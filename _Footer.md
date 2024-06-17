@@ -1,3 +1,0 @@
-```cs
-Debug.Log("Footer");
-```

@@ -1,4 +1,4 @@
-### ModAPI.LoadTexture(string fullPath, FilterMode filterMode = FilterMode.Point)
+#### ModAPI.LoadTexture(string fullPath, FilterMode filterMode = FilterMode.Point)
 ```cs
 using UnityEngine;
 using WorldBoxModLoader;
@@ -18,7 +18,7 @@ namespace SampleMod
 }
 ```
 ----
-### ModAPI.LoadSprite(string fullPath, FilterMode filterMode = FilterMode.Point, int pixelsPerUnit = 20)
+#### ModAPI.LoadSprite(string fullPath, FilterMode filterMode = FilterMode.Point, int pixelsPerUnit = 20)
 ```cs
 using UnityEngine;
 using WorldBoxModLoader;
@@ -37,7 +37,7 @@ namespace SampleMod
 }
 ```
 ----
-### ModAPI.LoadSound(string fullPath)
+#### ModAPI.LoadSound(string fullPath)
 ```cs
 using UnityEngine;
 using WorldBoxModLoader;
@@ -56,9 +56,9 @@ namespace SampleMod
 }
 ```
 ----
-### ModAPI.CreateSimplePowerButton([NotNull] string buttonName, UnityAction buttonAction, Sprite buttonIcon)
-### ModAPI.GetTab(string tabName)
-### ModAPI.AddButtonToTab(PowerButton button, PowersTab tab, Vector2 position)
+#### ModAPI.CreateSimplePowerButton([NotNull] string buttonName, UnityAction buttonAction, Sprite buttonIcon)
+#### ModAPI.GetTab(string tabName)
+#### ModAPI.AddButtonToTab(PowerButton button, PowersTab tab, Vector2 position)
 ```cs
 using UnityEngine;
 using WorldBoxModLoader;

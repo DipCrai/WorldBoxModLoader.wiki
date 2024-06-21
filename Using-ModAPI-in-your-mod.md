@@ -86,6 +86,7 @@ namespace SampleMod
     }
 }
 ```
+----
 #### Utils.CreateTab(string tabName, string titleKey, Sprite tabIcon)
 ```cs
 using WorldBoxModLoader.ModAPI;

@@ -1,4 +1,4 @@
-#### ModAPI.LoadTexture(string fullPath, FilterMode filterMode = FilterMode.Point)
+#### Utils.LoadTexture(string fullPath, FilterMode filterMode = FilterMode.Point)
 ```cs
 using UnityEngine;
 using WorldBoxModLoader.ModAPI;
@@ -18,7 +18,7 @@ namespace SampleMod
 }
 ```
 ----
-#### ModAPI.LoadSprite(string fullPath, FilterMode filterMode = FilterMode.Point, int pixelsPerUnit = 20)
+#### Utils.LoadSprite(string fullPath, FilterMode filterMode = FilterMode.Point, int pixelsPerUnit = 20)
 ```cs
 using UnityEngine;
 using WorldBoxModLoader.ModAPI;
@@ -37,7 +37,7 @@ namespace SampleMod
 }
 ```
 ----
-#### ModAPI.LoadSound(string fullPath)
+#### Utils.LoadSound(string fullPath)
 ```cs
 using UnityEngine;
 using WorldBoxModLoader.ModAPI;
@@ -56,9 +56,9 @@ namespace SampleMod
 }
 ```
 ----
-#### ModAPI.CreateSimplePowerButton([NotNull] string buttonName, UnityAction buttonAction, Sprite buttonIcon)
-#### ModAPI.GetTab(string tabName)
-#### ModAPI.AddButtonToTab(PowerButton button, PowersTab tab, Vector2 position)
+#### Utils.CreateSimplePowerButton([NotNull] string buttonName, UnityAction buttonAction, Sprite buttonIcon)
+#### Utils.GetTab(string tabName)
+#### Utils.AddButtonToTab(PowerButton button, PowersTab tab, Vector2 position)
 ```cs
 using UnityEngine;
 using WorldBoxModLoader.ModAPI;
@@ -85,4 +85,20 @@ namespace SampleMod
         }
     }
 }
+```
+#### Utils.CreateTab(string tabName, string titleKey, Sprite tabIcon)
+```cs
+using WorldBoxModLoader.ModAPI;
+
+namespace SampleMod
+{
+    public class Mod
+    {
+        public static void Main()
+        {
+            PowersTab powersTab = Utils.CreateTab("TabName", "Sample Title", Utils.LoadSprite("TabIcon.png"));
+        }
+    }
+}
+
 ```

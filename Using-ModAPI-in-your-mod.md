@@ -1,7 +1,7 @@
 #### ModAPI.LoadTexture(string fullPath, FilterMode filterMode = FilterMode.Point)
 ```cs
 using UnityEngine;
-using WorldBoxModLoader;
+using WorldBoxModLoader.ModAPI;
 
 namespace SampleMod
 {
@@ -11,7 +11,7 @@ namespace SampleMod
         {
             GameObject sampleObject = new GameObject("SampleObject");
             SpriteRenderer spriteRenderer = sampleObject.AddComponent<SpriteRenderer>();
-            Texture2D texture = ModAPI.LoadTexture("texture.png");
+            Texture2D texture = Utils.LoadTexture("texture.png");
             spriteRenderer.material.SetTexture("_NORMALMAP", texture);
         }
     }
@@ -21,7 +21,7 @@ namespace SampleMod
 #### ModAPI.LoadSprite(string fullPath, FilterMode filterMode = FilterMode.Point, int pixelsPerUnit = 20)
 ```cs
 using UnityEngine;
-using WorldBoxModLoader;
+using WorldBoxModLoader.ModAPI;
 
 namespace SampleMod
 {
@@ -31,7 +31,7 @@ namespace SampleMod
         {
             GameObject sampleObject = new GameObject("SampleObject");
             SpriteRenderer spriteRenderer = sampleObject.AddComponent<SpriteRenderer>();
-            spriteRenderer.sprite = ModAPI.LoadSprite("sprite.png");
+            spriteRenderer.sprite = Utils.LoadSprite("sprite.png");
         }
     }
 }
@@ -40,7 +40,7 @@ namespace SampleMod
 #### ModAPI.LoadSound(string fullPath)
 ```cs
 using UnityEngine;
-using WorldBoxModLoader;
+using WorldBoxModLoader.ModAPI;
 
 namespace SampleMod
 {
@@ -50,7 +50,7 @@ namespace SampleMod
         {
             GameObject sampleObject = new GameObject("SampleObject");
             AudioSource audioSource = sampleObject.AddComponent<AudioSource>();
-            audioSource.clip = ModAPI.LoadSound("sound.mp3");
+            audioSource.clip = Utils.LoadSound("sound.mp3");
         }
     }
 }
@@ -61,7 +61,7 @@ namespace SampleMod
 #### ModAPI.AddButtonToTab(PowerButton button, PowersTab tab, Vector2 position)
 ```cs
 using UnityEngine;
-using WorldBoxModLoader;
+using WorldBoxModLoader.ModAPI;
 
 namespace SampleMod
 {
@@ -72,9 +72,9 @@ namespace SampleMod
             GameObject sampleObject = new GameObject("SampleObject");
             SampleComponent sampleComponent = sampleObject.AddComponent<SampleComponent>();
 
-            PowerButton powerButton = ModAPI.CreateSimplePowerButton("Multiplayer menu", sampleComponent.Toggle, ModAPI.LoadSprite("icon.png"));
-            PowersTab powersTab = ModAPI.GetTab("Tab_Main");
-            ModAPI.AddButtonToTab(powerButton, powersTab, Vector2.zero);
+            PowerButton powerButton = Utils.CreateSimplePowerButton("Multiplayer menu", sampleComponent.Toggle, Utils.LoadSprite("icon.png"));
+            PowersTab powersTab = Utils.GetTab("Tab_Main");
+            Utils.AddButtonToTab(powerButton, powersTab, Vector2.zero);
         }
     }
     public class SampleComponent : MonoBehaviour

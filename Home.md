@@ -8,3 +8,4 @@
 * [Utils.CreateSimplePowerButton](https://github.com/DipCrai/WorldBoxModLoader/wiki/Using-ModAPI-in-your-mod#modapicreatesimplepowerbuttonnotnull-string-buttonname-unityaction-buttonaction-sprite-buttonicon)
 * [Utils.GetTab](https://github.com/DipCrai/WorldBoxModLoader/wiki/Using-ModAPI-in-your-mod#modapigettabstring-tabname)
 * [Utils.AddButtonToTab](https://github.com/DipCrai/WorldBoxModLoader/wiki/Using-ModAPI-in-your-mod#modapiaddbuttontotabpowerbutton-button-powerstab-tab-vector2-position)
+* [Utils.CreateTab](https://github.com/DipCrai/WorldBoxModLoader/wiki/Using-ModAPI-in-your-mod#utilscreatetabstring-tabname-string-titlekey-sprite-tabicon)

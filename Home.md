@@ -9,3 +9,6 @@
 * [Utils.GetTab](https://github.com/DipCrai/WorldBoxModLoader/wiki/Using-ModAPI-in-your-mod#modapigettabstring-tabname)
 * [Utils.AddButtonToTab](https://github.com/DipCrai/WorldBoxModLoader/wiki/Using-ModAPI-in-your-mod#modapiaddbuttontotabpowerbutton-button-powerstab-tab-vector2-position)
 * [Utils.CreateTab](https://github.com/DipCrai/WorldBoxModLoader/wiki/Using-ModAPI-in-your-mod#utilscreatetabstring-tabname-string-titlekey-sprite-tabicon)
+## [Publishing and updating your mod](https://github.com/DipCrai/WorldBoxModLoader/wiki/Publishing-and-updating-your-mod)
+* [Publishing your mod](https://github.com/DipCrai/WorldBoxModLoader/wiki/Publishing-and-updating-your-mod#publishing-your-mod)
+* [Updating your mod](https://github.com/DipCrai/WorldBoxModLoader/wiki/Publishing-and-updating-your-mod#updating-your-mod)
